@@ -25,14 +25,7 @@ SECRET_KEY = 'django-insecure-lune&z^a!8&!_yqiv^9pr6it6$zz)-#u$%%ff)-kull0oc(l#)
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = os.environ.get('DJANGO_ALLOWED_HOSTS', '127.0.0.1,localhost,backend').split(',')
-
-DOMAIN_NAME = "theproductpeek.shop" # Your actual domain
-if DOMAIN_NAME not in ALLOWED_HOSTS:
-    ALLOWED_HOSTS.append(DOMAIN_NAME)
-if f"www.{DOMAIN_NAME}" not in ALLOWED_HOSTS:
-    ALLOWED_HOSTS.append(f"www.{DOMAIN_NAME}")
-
+ALLOWED_HOSTS = [*]
 
 # Application definition
 
